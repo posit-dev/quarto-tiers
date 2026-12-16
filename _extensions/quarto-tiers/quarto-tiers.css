@@ -13,7 +13,13 @@
 .badge-beta,
 .badge-beta:hover,
 .badge-drivers,
-.badge-drivers:hover {
+.badge-drivers:hover,
+.badge-cis1,
+.badge-cis1:hover,
+.badge-cis2,
+.badge-cis2:hover,
+.badge-stig,
+.badge-stig:hover {
   color: #fff;
   white-space: nowrap;
   text-decoration: none;
@@ -104,6 +110,37 @@
 }
 
 .badge-drivers:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 3px 5px rgba(0,0,0,0.3), inset 0 1px 0 rgba(255,255,255,0.35);
+}
+
+/* Hardening-level badges (CIS/STIG how-to) */
+.badge-cis1 {
+  background-color: #297075;
+  background-image: linear-gradient(180deg, rgba(255,255,255,0.15) 0%, rgba(0,0,0,0.1) 100%);
+}
+
+.badge-cis1:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 3px 5px rgba(0,0,0,0.3), inset 0 1px 0 rgba(255,255,255,0.35);
+}
+
+.badge-cis2 {
+  background-color: #305775;
+  background-image: linear-gradient(180deg, rgba(255,255,255,0.15) 0%, rgba(0,0,0,0.1) 100%);
+}
+
+.badge-cis2:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 3px 5px rgba(0,0,0,0.3), inset 0 1px 0 rgba(255,255,255,0.35);
+}
+
+.badge-stig {
+  background-color: #9A4665;
+  background-image: linear-gradient(180deg, rgba(255,255,255,0.15) 0%, rgba(0,0,0,0.1) 100%);
+}
+
+.badge-stig:hover {
   transform: translateY(-1px);
   box-shadow: 0 3px 5px rgba(0,0,0,0.3), inset 0 1px 0 rgba(255,255,255,0.35);
 }
