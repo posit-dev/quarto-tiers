@@ -74,6 +74,12 @@ This feature is in preview. Preview features are unsupported and may face breaki
 
 Beta features are features that are still under development and may change in the future. These features often have known limitations that prevent them from being made available widely, but may be enabled on your account for experimentation. Your feedback on these features helps shape future work.
 
+### Hardening levels
+
+{{< requirement "CIS Level 1" >}} {{< requirement "CIS Level 2" >}} {{< requirement STIG >}}
+
+Marks a step with the operating-system hardening level that first requires it: a Center for Internet Security (CIS) Benchmark Level 1 or Level 2 profile, or a Defense Information Systems Agency (DISA) Security Technical Implementation Guide (STIG).
+
 ### Standing together
 
 {{< tier Workbench >}} {{< tier Basic >}} {{< tier Enhanced >}} {{< tier Advanced >}} {{< tier Alternate >}}

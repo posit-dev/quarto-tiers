@@ -30,7 +30,10 @@ local badge_classes = {
   Workbench = 'badge-wb',        -- posit burgundy
   Preview = 'badge-preview',     -- posit darkened orange
   Beta = 'badge-beta',           -- posit dark yellow
-  ["Pro Drivers"] = 'badge-drivers',  
+  ["Pro Drivers"] = 'badge-drivers',
+  ["CIS Level 1"] = 'badge-cis1', -- hardening level: posit teal
+  ["CIS Level 2"] = 'badge-cis2', -- hardening level: posit blue
+  STIG = 'badge-stig',            -- hardening level: posit burgundy
 }
 
 -- Utility to resolve metadata override
